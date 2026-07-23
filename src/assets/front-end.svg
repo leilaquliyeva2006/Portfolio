@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .primary { fill:#111; font-family:Arial,Helvetica,sans-serif; font-weight:700; }
+      .secondary { fill:#6b7280; font-family:Arial,Helvetica,sans-serif; font-weight:400; }
+      .icon { fill:none; stroke:#111; stroke-width:10; stroke-linecap:round; stroke-linejoin:round; }
+    </style>
+  </defs>
+  <g transform="translate(40,170)">
+    <polyline class="icon" points="50,0 10,40 50,80"/>
+    <line class="icon" x1="70" y1="88" x2="105" y2="-8"/>
+    <polyline class="icon" points="125,0 165,40 125,80"/>
+  </g>
+  <text x="220" y="215" font-size="54" class="primary">FRONTEND</text>
+  <text x="220" y="270" font-size="40" class="secondary">DEVELOPER</text>
+</svg>
